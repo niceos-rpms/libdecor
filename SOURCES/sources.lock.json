@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libdecor-0.2.5.tar.xz",
+      "gost12": "017240c4a70c67d5803b8d195674609b6fefa6c6520e1647b35ba1903ad26f76",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libdecor-0.2.5.tar.xz",
+      "remote_url": "https://gitlab.freedesktop.org/libdecor/libdecor/-/releases/0.2.5/downloads/libdecor-0.2.5.tar.xz",
+      "sha256": "7fd50f780a4fee90a03f7b2c09055033e488654cbaff4a0c4bbae616bac9cd1c",
+      "size": 45380,
+      "token": "https://gitlab.freedesktop.org/libdecor/libdecor/-/releases/0.2.5/downloads/libdecor-0.2.5.tar.xz",
+      "wanted": "libdecor-0.2.5.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libdecor",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.2.5-1",
+    "name": "libdecor",
+    "release": "1",
+    "version": "0.2.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libdecor.spec",
+    "gost12": "713111b3bfb278ed50cd86d9e8593236fec46a0a566dc2d1816bbab0be15a1b8",
+    "preprocessed_sha256": "ce521bbf6a3412d40db22899b0f47d6b24d5e72ddc9ac08c9d48afac7618bcbb",
+    "sha256": "3f558b007aa6eb8c7b8ffd7f851b17ee02d7bd4e25150ed63232e1d07fe8bce6"
+  }
+}

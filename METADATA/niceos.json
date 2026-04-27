@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libdecor:libdecor:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "meson",
+      "pkgconfig",
+      "pkgconfig(cairo)",
+      "pkgconfig(dbus-1)",
+      "pkgconfig(gtk+-3.0)",
+      "pkgconfig(pangocairo)",
+      "pkgconfig(wayland-client)",
+      "pkgconfig(wayland-cursor)",
+      "pkgconfig(wayland-protocols)",
+      "pkgconfig(xkbcommon)"
+    ],
+    "Requires": [
+      "libdecor(x86-64) = 0.2.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libdecor@0.2.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1a13dff78f67943bc724f522a17d4393b58171cdc6e16bf4f8387e418816ff66",
+  "metadata_format": 2,
+  "package_dir": "libdecor",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libdecor.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libdecor-0.2.5.tar.xz",
+        "gost12": "017240c4a70c67d5803b8d195674609b6fefa6c6520e1647b35ba1903ad26f76",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libdecor-0.2.5.tar.xz",
+        "remote_url": "https://gitlab.freedesktop.org/libdecor/libdecor/-/releases/0.2.5/downloads/libdecor-0.2.5.tar.xz",
+        "sha256": "7fd50f780a4fee90a03f7b2c09055033e488654cbaff4a0c4bbae616bac9cd1c",
+        "size": 45380,
+        "token": "https://gitlab.freedesktop.org/libdecor/libdecor/-/releases/0.2.5/downloads/libdecor-0.2.5.tar.xz",
+        "wanted": "libdecor-0.2.5.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.2.5-1",
+    "gost12": "713111b3bfb278ed50cd86d9e8593236fec46a0a566dc2d1816bbab0be15a1b8",
+    "license": "MIT",
+    "name_tag": "libdecor",
+    "preprocessed_sha256": "ce521bbf6a3412d40db22899b0f47d6b24d5e72ddc9ac08c9d48afac7618bcbb",
+    "release": "1",
+    "sha256": "3f558b007aa6eb8c7b8ffd7f851b17ee02d7bd4e25150ed63232e1d07fe8bce6",
+    "summary": "Wayland client-side decoration library",
+    "url": "https://gitlab.freedesktop.org/libdecor/libdecor",
+    "version": "0.2.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gitlab.freedesktop.org"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/libdecor/libdecor"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libdecor",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdecor"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3f558b007aa6eb8c7b8ffd7f851b17ee02d7bd4e25150ed63232e1d07fe8bce6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1a13dff78f67943bc724f522a17d4393b58171cdc6e16bf4f8387e418816ff66"
+        }
+      ],
+      "purl": "pkg:rpm/libdecor@0.2.5-1",
+      "type": "library",
+      "version": "0.2.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7fd50f780a4fee90a03f7b2c09055033e488654cbaff4a0c4bbae616bac9cd1c"
+        }
+      ],
+      "name": "libdecor-0.2.5.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gitlab.freedesktop.org/libdecor/libdecor/-/releases/0.2.5/downloads/libdecor-0.2.5.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libdecor-0.2.5.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/libdecor/libdecor"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libdecor",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdecor"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3f558b007aa6eb8c7b8ffd7f851b17ee02d7bd4e25150ed63232e1d07fe8bce6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1a13dff78f67943bc724f522a17d4393b58171cdc6e16bf4f8387e418816ff66"
+        }
+      ],
+      "purl": "pkg:rpm/libdecor@0.2.5-1",
+      "type": "library",
+      "version": "0.2.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

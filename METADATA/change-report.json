@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libdecor",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.2.5-1",
+        "old": "0.2.5-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libdecor",
+        "old": "libdecor"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.2.5",
+        "old": "0.2.5"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libdecor-0.2.5.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3f558b007aa6eb8c7b8ffd7f851b17ee02d7bd4e25150ed63232e1d07fe8bce6",
+      "exists_in_core": true,
+      "new_sha256": "3f558b007aa6eb8c7b8ffd7f851b17ee02d7bd4e25150ed63232e1d07fe8bce6",
+      "old_lock_sha256": "3f558b007aa6eb8c7b8ffd7f851b17ee02d7bd4e25150ed63232e1d07fe8bce6"
+    },
+    "spec_file": "libdecor.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libdecor",
+  "run_id": "20260427T175349Z"
+}
